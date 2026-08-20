@@ -1,0 +1,10 @@
+{
+   "name": "NavController",
+   "desription": "A simple navigation controller for web applications.",
+    "version": "1.0.0",
+    "manifest_version": 3,
+    "permissions": ["activeTAB", "scripting"],
+    "action": {
+        "default_popup": "Index.html"
+    }
+}
